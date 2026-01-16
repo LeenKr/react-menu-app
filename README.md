@@ -1,5 +1,4 @@
 # React Restaurant Menu App 🍽️
-
 A simple React project that displays a restaurant menu with multiple pages مثل (Home, Menu, About, Contact).
 
 ## Features
